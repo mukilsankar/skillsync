@@ -1,0 +1,46 @@
+[
+    {
+        "title": "Software Engineer",
+        "skills": [
+            "Python",
+            "Django",
+            "FastAPI",
+            "React",
+            "SQL"
+        ],
+        "description": "We are looking for a Software Engineer to build scalable web applications."
+    },
+    {
+        "title": "Data Scientist",
+        "skills": [
+            "Python",
+            "Pandas",
+            "Scikit-learn",
+            "TensorFlow",
+            "SQL"
+        ],
+        "description": "Join our team to build predictive models and analyze complex datasets."
+    },
+    {
+        "title": "Frontend Developer",
+        "skills": [
+            "JavaScript",
+            "React",
+            "Vue",
+            "CSS",
+            "HTML"
+        ],
+        "description": "Create beautiful and responsive user interfaces."
+    },
+    {
+        "title": "Product Manager",
+        "skills": [
+            "Agile",
+            "Scrum",
+            "Roadmapping",
+            "Communication",
+            "Jira"
+        ],
+        "description": "Lead product development from conception to launch."
+    }
+]

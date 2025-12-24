@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "920962509748",
+    "project_id": "jobreq-7b966",
+    "storage_bucket": "jobreq-7b966.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:920962509748:android:45cc2db5598e869433e0e1",
+        "android_client_info": {
+          "package_name": "com.example.job"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBySSgB6MnlooXOOJFlgv1n5fBG9Hi4Iuw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
